@@ -1,5 +1,6 @@
 import MirrorButton from "./MirrorButton";
-import FloatingButton from "./FloatingButton";
+import BubblePopButton from "./BubblePopButton";
+import GravityButton from "./GravityButton";
 import "./ButtonContainer.css";
 function ButtonContainer() {
     return (
@@ -7,7 +8,8 @@ function ButtonContainer() {
             <div className="btn-container">
                 <button>Click</button>
                 <MirrorButton onClick={() => alert("MirrorButton clicked!")}>Click</MirrorButton>
-                <FloatingButton onClick={() => alert("FloatingButton clicked!")}>Click</FloatingButton>
+                <BubblePopButton onClick={() => alert("BubblePopButton clicked!")}>Click</BubblePopButton>
+                <GravityButton onClick={() => alert("GravityButton clicked!")}>Click</GravityButton>
             </div>
         </>
     );

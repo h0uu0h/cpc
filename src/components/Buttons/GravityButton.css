@@ -1,0 +1,29 @@
+.gravity-btn {
+    position: relative;
+    /* 胶囊形状 */
+    border-radius: 50px;
+    border: none;
+    /* 这里的内边距要适中，确保文字原来在正中间 */
+    padding: 12px 36px;
+
+    background: #1e1e24;
+    color: #fff;
+    cursor: pointer;
+    overflow: hidden;
+    /* 防止文字掉出按钮外面 */
+
+    /* 增加一点阴影 */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: background 0.3s;
+}
+
+.gravity-btn:hover {
+    background: #33333a;
+}
+
+.gravity-text {
+    position: relative;
+    display: inline-block;
+    /* 确保文字容器不会影响布局 */
+    pointer-events: none;
+}

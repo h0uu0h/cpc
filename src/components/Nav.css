@@ -1,0 +1,32 @@
+.nav {
+    display: flex;
+    flex-direction: column;
+    /* background-color: #222; */
+}
+
+
+.nav a {
+    color: #fff;
+    font-size: 2rem;
+    text-decoration: none;
+    line-height: 1;
+    transition: all 0.3s ease;
+}
+
+.nav a:hover {
+    color: #6ec1ff;
+    font-size: 5rem;
+    font-weight: 700;
+}
+
+.nav div.active {
+    width: fit-content;
+    background-color: #6ec1ff;
+}
+
+.nav a.active {
+    font-weight: 700;
+    font-size: 5rem;
+    color: #ffffff;
+    text-decoration: none;
+}

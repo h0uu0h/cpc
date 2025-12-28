@@ -1,0 +1,79 @@
+.mirror-button {
+    position: relative;
+    border: none;
+    padding: 10px 28px;
+    border-radius: 14px;
+    background: rgb(0, 0, 0);
+    border:  1px solid rgba(255, 255, 255, 0.789);
+    overflow: hidden;
+    cursor: pointer;
+
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.334),
+        inset 0 0 10px rgb(255, 255, 255);
+
+    transition: all 0.3s ease;
+}
+
+.mirror-button:active {
+    transform: scale(0.96);
+}
+
+/* 摄像头反射层 */
+.mirror-video {
+    position: absolute;
+    inset: -20%;
+    width: 140%;
+    height: 140%;
+    object-fit: cover;
+
+    filter:
+        blur(4px) brightness(1.1) contrast(1.1) saturate(1.2);
+
+    transform: scaleX(-1);
+    /* 镜面感关键 */
+    opacity: 0.8;
+    z-index: 0;
+}
+
+/* 高光反射条 */
+.mirror-highlight {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg,
+            rgba(255, 255, 255, 0.651),
+            rgba(0, 0, 0, 0.821) 40%,
+            rgba(0, 0, 0, 0.2) 60%,
+            rgb(255, 255, 255));
+    mix-blend-mode: screen;
+    opacity: 0.5;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* 内容 */
+.mirror-content {
+    mix-blend-mode: soft-light;
+    filter: blur(0.1px);
+    position: relative;
+    z-index: 2;
+    color: rgb(0, 0, 0);
+    text-shadow: 0 0.2px 0.5px rgb(255, 255, 255);
+    font-weight: 500;
+}
+
+.mirror-button:hover {
+    border-color: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.741);
+    scale: 1.1;
+
+}
+
+/* hover 反光增强 */
+.mirror-button:hover .mirror-video {
+    filter:
+        blur(8px) brightness(1.2) contrast(1.2);
+}
+
+.mirror-button:hover .mirror-highlight {
+    opacity: 0.9;
+}

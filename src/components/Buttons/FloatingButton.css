@@ -1,0 +1,106 @@
+.floating-button {
+    position: relative;
+    overflow: hidden;
+    border: none;
+    border-radius: 16px;
+    padding: 16px 32px;
+    background: rgba(30, 30, 40, 0.35);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    cursor: pointer;
+    color: #fff;
+    font-weight: 500;
+    transition: transform 0.15s ease;
+}
+
+.floating-button:active {
+    transform: scale(0.95);
+}
+
+/* 漂浮色块基础样式 */
+.floating-circle {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(35px);
+    opacity: 0.3;
+    mix-blend-mode: screen;
+}
+
+/* 色块 1: 左上漂浮，暖色 */
+.circle1 {
+    width: 100px;
+    height: 100px;
+    background: hsla(200, 80%, 60%, 0.25);
+    top: -30%;
+    left: -20%;
+    animation: float1 8s infinite ease-in-out alternate;
+}
+
+/* 色块 2: 右下漂浮，冷色 */
+.circle2 {
+    width: 120px;
+    height: 120px;
+    background: hsla(280, 60%, 50%, 0.2);
+    bottom: -25%;
+    right: -25%;
+    animation: float2 10s infinite ease-in-out alternate;
+}
+
+/* 色块 3: 中间漂浮，青色 */
+.circle3 {
+    width: 80px;
+    height: 80px;
+    background: hsla(160, 70%, 55%, 0.15);
+    top: 30%;
+    left: 40%;
+    animation: float3 12s infinite ease-in-out alternate;
+}
+
+/* 动画位移 + scale，漂浮感更强 */
+@keyframes float1 {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate(25px, 15px) scale(1.1);
+    }
+
+    100% {
+        transform: translate(0, 30px) scale(0.95);
+    }
+}
+
+@keyframes float2 {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate(-20px, -25px) scale(1.05);
+    }
+
+    100% {
+        transform: translate(-30px, 10px) scale(0.9);
+    }
+}
+
+@keyframes float3 {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate(15px, -15px) scale(1.05);
+    }
+
+    100% {
+        transform: translate(-15px, 20px) scale(0.95);
+    }
+}
+
+/* 内容层始终在最上面 */
+.button-content {
+    position: relative;
+    z-index: 2;
+}

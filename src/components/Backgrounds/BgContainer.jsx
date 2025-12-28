@@ -1,6 +1,7 @@
 import RainBg from "./RainBg";
 import WaveBg from "./WaveBg";
 import CurtainBg from "./CurtainBg";
+import IridescentCube from "./IridescentCube";
 
 const BgContainer = () => {
     return (
@@ -12,6 +13,7 @@ const BgContainer = () => {
             <WaveBg mode="rain" color="#ff4b04ff" bgColor="#ffe469ff"/>
             <WaveBg mode="storm" gridSize={1} color="#008cffff" bgColor="#000000ff"/>
             <CurtainBg />
+            <IridescentCube />
         </>
     );
 };

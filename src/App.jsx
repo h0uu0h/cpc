@@ -8,7 +8,7 @@ import Nav from "./components/Nav";
 
 function App() {
     return (
-        <Router basename="/">
+        <Router basename="/cpc">
           <div className="container">
             <Nav />
             <Routes>

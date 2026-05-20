@@ -2,10 +2,14 @@ import RainBg from "./RainBg";
 import WaveBg from "./WaveBg";
 import CurtainBg from "./CurtainBg";
 import IridescentCube from "./IridescentCube";
+import WindParticleBg from "./WindParticleBg";
+import ColorWaveBg from "./ColorWaveBg";
 
 const BgContainer = () => {
     return (
         <>
+            <ColorWaveBg />
+            <WindParticleBg />
             <RainBg />
             <WaveBg />
             <WaveBg mode="still" color="#ffffffff" bgColor="#6EC1FF"/>
